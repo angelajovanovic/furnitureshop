@@ -22,14 +22,14 @@ Projekat veb prodavnice nameštaja i dekoracije za dom (**HOME LOVE**) razvijen 
 
 ## Pregled ekrana
 
-### Zaglavlje i navigacija
-![Zaglavlje i navigacija](screenshots/header-branding.png)
+### Stranica proizvoda
+![Stranica proizvoda](screenshots/single-product.png)
 
 ### Katalog i filteri
 ![Katalog i filteri](screenshots/shop-catalog.png)
 
-### Stranica proizvoda
-![Stranica proizvoda](screenshots/single-product.png)
+### Korpa
+![Korpa](screenshots/cart.png)
 
 ### Checkout i obračun porudžbine
-![Checkout](screenshots/checkout.png)
+![Checkout](screenshots/checkout.png)  
